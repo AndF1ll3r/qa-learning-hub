@@ -1,0 +1,76 @@
+# Avaliação de Acessibilidade de Site
+
+![Escola Britânica de Artes Criativas](imagens/image1.png)
+
+| | |
+|---|---|
+| **Site** | http://lojaebac.ebaconline.art.br/ |
+| **Movimentação avaliada** | http://lojaebac.ebaconline.art.br/product/cassius-sparring-tank/ |
+| **Ferramenta utilizada** | Google Ligthhouse |
+| **Testador** | Thiago B. Oliveira |
+| **Squad** | Time Vendas 1 |
+
+## Métricas de Avaliação
+
+### Acessibilidade — Score: 80
+
+**Desvios para possíveis melhorias:**
+
+- Os botões não têm um nome acessível
+  - **Resumo:** Quando um botão não tem um nome acessível, os leitores de tela o anunciam como "botão", tornando-o inutilizável para usuários que dependem de leitores de tela.
+- Elementos de imagem não têm atributos
+  - **Resumo:** Os elementos informativos devem ter como objetivo um texto alternativo curto e descritivo. Elementos decorativos podem ser ignorados com um atributo vazio.
+
+> **Obs.:** Anexo na página 2
+
+### Performance — Score: 14
+
+**Desvios para possíveis melhorias:**
+
+- Elimine recursos de bloqueio de renderização
+  - **Tempo:** 8,73s (abaixo)
+  - **Resumo:** Os recursos estão bloqueando a primeira pintura da sua página. Considere entregar JS/CSS crítico inline e adiar todos os JS/estilos não críticos.
+
+> **Obs.:** Anexo na página 2
+
+### Boas Práticas — Score: 67
+
+**Desvios para possíveis melhorias:**
+
+- Exibe imagens com baixa resolução
+  - **Resumo:** As dimensões naturais da imagem devem ser proporcionais ao tamanho da tela e à proporção de pixels para maximizar a clareza da imagem.
+
+> **Obs.:** Anexo na página 2
+
+### SEO — Score: 70
+
+**Desvios para possíveis melhorias:**
+
+- O documento não tem uma meta de descrição.
+  - **Resumo:** As metas de descrições podem ser incluídas nos resultados da pesquisa para resumir de forma concisa o conteúdo da página.
+
+## Anexos
+
+- **Acessibilidade:** *(captura de tela do relatório do Lighthouse, imagem não incluída)*
+- **Performance:** *(captura de tela do relatório do Lighthouse, imagem não incluída)*
+  - **Obs.:** As métricas do tempo da performance.
+- **Boas Práticas:** *(captura de tela do relatório do Lighthouse, imagem não incluída)*
+
+| | |
+|---|---|
+| **Quantidade de Erros** | 5 erros |
+| **Nível resultante** | A (Média) |
+
+## Conclusão e Melhorias
+
+**Resumo:** Foi visto que a página em questão, os pontos mais notáveis foram a acessibilidade dos botões e baixa resolução dos mesmos. Corrigindo esses desvios a analise pode ser elevada de nível **"A"** (a média predominante) para o nível **"AAA"**.
+
+---
+
+# Exercício 2: Alteração do front via DevTools
+
+![Captura 1](imagens/image7.png)
+
+![Captura 2](imagens/image8.png)
+
+![Captura 3](imagens/image9.png)
