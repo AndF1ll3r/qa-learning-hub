@@ -1,0 +1,40 @@
+
+> test
+> node --test --test-concurrency=1 tests/loja.test.js
+
+▶ customers | Health check
+  ✔ responde à consulta autenticada com uma lista (32.192495ms)
+✔ customers | Health check (256.35886ms)
+▶ customers | Contrato
+  ✔ valida os campos e tipos de um registro real e da listagem (119.251119ms)
+✔ customers | Contrato (119.646084ms)
+▶ customers | Funcionais
+  ✔ persiste a alteração sem trocar o identificador (234.09338ms)
+  ✔ recusa um campo com tipo inválido (45.796537ms)
+  ✔ informa que o identificador não existe (23.318964ms)
+✔ customers | Funcionais (308.619642ms)
+▶ orders | Health check
+  ✔ responde à consulta autenticada com uma lista (47.674802ms)
+✔ orders | Health check (48.442087ms)
+▶ orders | Contrato
+  ✔ valida os campos e tipos de um registro real e da listagem (134.163765ms)
+✔ orders | Contrato (134.64411ms)
+▶ orders | Funcionais
+  ✔ persiste a alteração sem trocar o identificador (84.168435ms)
+  ✔ recusa um campo com tipo inválido (17.17182ms)
+  ✔ informa que o identificador não existe (16.595987ms)
+✔ orders | Funcionais (119.371869ms)
+▶ customers | Aceitação
+  ✔ permite localizar o cliente cadastrado pelo e-mail (61.295761ms)
+✔ customers | Aceitação (64.905636ms)
+▶ orders | Aceitação
+  ✔ registra um pedido e o apresenta no histórico do cliente correto (120.162169ms)
+✔ orders | Aceitação (120.526166ms)
+ℹ tests 12
+ℹ suites 8
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2092.479332

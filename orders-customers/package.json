@@ -1,0 +1,15 @@
+{
+  "name": "ebac-api",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/loja.test.js",
+    "health": "node --test --test-name-pattern=\"Health check\" tests/loja.test.js",
+    "contrato": "node --test --test-name-pattern=\"Contrato\" tests/loja.test.js",
+    "aceitacao": "node --test --test-name-pattern=\"Aceitação\" tests/loja.test.js",
+    "funcionais": "node --test --test-name-pattern=\"Funcionais\" tests/loja.test.js"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "pactum": "^3.9.1"
+  }
+}
